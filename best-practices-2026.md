@@ -16,11 +16,11 @@
 | 1 | **智能体标准开始统一托管**。2025-12-09，Linux 基金会成立 Agentic AI Foundation（AAIF），首批项目为 Anthropic 的 MCP、OpenAI 的 AGENTS.md、Block 的 goose；A2A（智能体间通信协议）已于 2026-03 发布 1.0 版，据报道于 2026 年 8 月加入 AAIF | 选技术栈时优先用这些开放标准，降低被单一厂商绑定的风险 | [AAIF 成立公告](https://aaif.io/news/linux-foundation-announces-formation-of-aaif)、[A2A 协议](https://a2a-protocol.org/)（[版本发布](https://github.com/a2aproject/A2A/releases)）、[Forbes 报道](https://www.forbes.com/sites/janakirammsv/2026/08/19/agent2agent-joins-the-agentic-ai-foundation-alongside-mcp/) |
 | 2 | **MCP 发布 2026-07-28 版规范**，是协议推出以来最大的一次修订：核心改为无状态（去掉会话握手），新增 `server/discover` 发现机制、Tasks 扩展、MCP Apps、扩展框架和正式的弃用政策，并加固了授权 | 已有的 MCP 服务器要按官方变更说明评估迁移；新项目直接按新规范开发 | [官方博客](https://blog.modelcontextprotocol.io/posts/2026-07-28/)、[变更说明](https://modelcontextprotocol.io/specification/2026-07-28/changelog) |
 | 3 | **能力打包与项目说明也有了开放格式**。Agent Skills（一个文件夹 = 指令 + 脚本 + 资源，按需加载）已发布为开放标准；AGENTS.md 是写给编程智能体看的项目说明文件 | 团队的做事方法可以写成 Skill 在不同 AI 工具间复用；每个代码仓库都应该有一份 AGENTS.md | [agentskills.io](https://agentskills.io/)、[AGENTS.md](https://agents.md/) |
-| 4 | **从“上下文工程”走向“运行框架”（harness）**。能连续工作数小时、跨越多个上下文窗口的长任务智能体进入实用阶段，关键不在模型而在外层的运行框架：任务拆分、进度记录、自我验证 | 做复杂任务时要设计运行框架，而不是只写一段提示词 | Anthropic：[Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)、[Harness design for long-running apps](https://www.anthropic.com/engineering/harness-design-long-running-apps) |
+| 4 | **从“上下文工程”走向“运行框架”（harness）**。能连续工作数小时、跨越多个上下文窗口的长任务智能体进入实用阶段，关键不在模型而在外层的运行框架：任务拆分、进度记录、自我验证 | 做复杂任务时要设计运行框架，而不是只写一段提示词 | Anthropic：[Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)、[Harness design for long-running apps](https://www.anthropic.com/research/harness-design-long-running-apps) |
 | 5 | **能力提升快、成本降得快，基准测试很快被“刷满”**。达到同一基准分数的成本快速下降，新基准往往几个月就接近满分；头部模型由少数几家实验室交替领先 | 别用公开排行榜选型，用自己的评估集；架构上保留换模型的余地 | [State of AI Report 2026](https://www.stateof.ai/)、[Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) |
 | 6 | **智能体安全成为独立领域**。OWASP 于 2025-12 发布《智能体应用十大风险（2026）》，覆盖目标劫持、工具滥用、身份与权限、记忆投毒、多智能体连锁故障等；State of AI Report 2026 强调，监控要看智能体**做了什么动作**，而不只是它的推理过程 | 智能体上线前按这份清单逐条自查，并记录完整的动作轨迹 | [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)、[State of AI Report 2026](https://www.stateof.ai/) |
 | 7 | **行业开始系统总结反模式**。Thoughtworks 技术雷达第 35 期（2026-11）把“人在回路的表演”“一律用前沿模型”“对智能体 Skill 的认知投降”“AI 驱动的文档泛滥”“朴素的上下文压缩”“智能体指令膨胀”“用代码产出量衡量生产率”“AI 加速的影子 IT”等 10 项列为“谨慎”，把智能体沙盒、威胁建模、交付路径梳理、渐进式上下文披露、变异测试列为“采用”；第 34 期（2026-04）的“默认使用 MCP”“忽视智能体工作流的持久性”等仍值得对照 | 选型和治理时对照这份反模式清单自查 | [AI 技术雷达（本仓库）](tech-radar-2026.md)、[Thoughtworks 技术雷达](https://www.thoughtworks.com/radar) |
-| 8 | **智能体安全从“审批每一步”转向“限制能接触什么”**。Anthropic 2026-05 公开的做法：用户对权限提示的同意率约 93%，逐条审批会疲劳，所以优先在环境层面限制（沙盒、网络出口管控、凭证不进沙盒）。Thoughtworks 指出，“私密数据 + 不可信内容 + 对外通信”三者同时具备，已是大多数有用智能体的默认状态 | 先设计隔离边界，再设计审批点；把凭证放在智能体够不着的地方 | Anthropic：[How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude)；[Thoughtworks 雷达第 34 期](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/04/tr_technology_radar_vol_34_en.pdf) |
+| 8 | **智能体安全从“审批每一步”转向“限制能接触什么”**。Anthropic 2026-05 公开的做法：用户对权限提示的同意率约 93%，逐条审批会疲劳，所以优先在环境层面限制（沙盒、网络出口管控、凭证不进沙盒）。Thoughtworks 指出，“私密数据 + 不可信内容 + 对外通信”三者同时具备，已是大多数有用智能体的默认状态 | 先设计隔离边界，再设计审批点；把凭证放在智能体够不着的地方 | Anthropic：[How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude)；[Thoughtworks 雷达第 34 期](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/04/tr_technology_radar_vol_34_en.pdf) |
 | 9 | **监管从原则走向细则**。中国 2026 年施行《网络安全法》AI 条款（1 月），印发《智能体规范应用与创新发展实施意见》（5 月，要求智能体执行操作不得超出用户授权范围），施行《人工智能拟人化互动服务管理暂行办法》（7 月）；欧盟“数字综合法案”2026-07 生效，高风险义务推迟到 2027-12 和 2028-08，但大部分透明度义务 2026-08 起已经适用 | 智能体分级授权从最佳实践变成政策要求；出海业务按新日期倒排合规计划 | [AI 合规时间线（本仓库）](ai-regulation-tracker.md) |
 | 10 | **编程智能体成了写代码的默认起点**。GitHub Octoverse 2026（2026-10-28）：到 2026-09，超过 40% 的 pull request 由智能体起草第一版（3 月为 17%）；2026 年新建的仓库里，带智能体配置文件的仓库平均提交数是不带的 8 倍；AI 辅助代码审查的使用量一年增长 90% 以上；TypeScript、Python、Rust 的合并 PR 中约 40%–44% 检测到 AI 参与 | 瓶颈从写代码转到审查和验证：给仓库写精简的 AGENTS.md、把测试接进智能体工作流（见第二部分），并给代码审查留出人手和时间 | [Octoverse 2026](https://github.blog/news-insights/octoverse/octoverse-commits-pushes-reach-new-highs-in-2026-as-developers-build-with-agents/) |
 
@@ -31,7 +31,7 @@
 ### 1. 能用工作流就别上智能体
 
 - **怎么做**：步骤固定的任务用提示链、路由、并行等工作流模式；只有“下一步该做什么”必须由模型判断时，才用智能体。
-- **依据**：Anthropic《[Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)》。
+- **依据**：Anthropic《[Building effective agents](https://www.anthropic.com/research/building-effective-agents)》。
 - **自查**：能画出固定流程图的，是不是硬做成了智能体？
 
 ### 2. 工具少而精，并按“给新同事写说明”的标准来写
@@ -44,13 +44,13 @@
   - 参数名不留歧义（`user_id` 而不是 `user`）；
   - 工具很多时，不要把全部定义一次性塞进上下文：用工具搜索按需发现，或让模型写代码来调用工具，中间结果留在上下文之外（Anthropic 的测试中，工具搜索把工具定义占用的 token 降低约 85%）；复杂参数附上调用示例；
   - 用多步、结果可验证的真实任务评估工具，留出不参与调优的测试集。
-- **依据**：Anthropic《[Writing effective tools for AI agents](https://www.anthropic.com/engineering/writing-tools-for-agents)》《[Introducing advanced tool use](https://www.anthropic.com/engineering/advanced-tool-use)》《[Code execution with MCP](https://www.anthropic.com/engineering/code-execution-with-mcp)》。
+- **依据**：Anthropic《[Writing effective tools for AI agents](https://www.anthropic.com/research/writing-tools-for-agents)》《[Introducing advanced tool use](https://www.anthropic.com/research/advanced-tool-use)》《[Code execution with MCP](https://www.anthropic.com/research/code-execution-with-mcp)》。
 - **自查**：把工具描述给一个不了解系统的人看，他能不能一次就用对？
 
 ### 3. 管好上下文：恰好够用，按需加载
 
 - **怎么做**：只给当前步骤需要的信息；大任务拆给子智能体，各自用干净的上下文，只把精简结论交回；长对话做压缩，关键信息写进结构化笔记；能力说明写成 Skill 按需加载，而不是全部塞进系统提示。
-- **依据**：Anthropic《[Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)》《[How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system)》；[Agent Skills](https://agentskills.io/)。
+- **依据**：Anthropic《[Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)》《[How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system)》；[Agent Skills](https://agentskills.io/)。
 - **自查**：上下文里有多少内容是这一步其实用不到的？
 
 ### 4. 长任务要有运行框架
@@ -61,7 +61,7 @@
   3. 每次只做一个功能，做完写进度、提交 git，确保随时能回退；
   4. 每次开工先读进度和 git 记录，先跑一遍基础验证，再做新功能；
   5. 只有像真实用户一样完成端到端测试，才能把功能标为“通过”。
-- **依据**：Anthropic《[Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)》。
+- **依据**：Anthropic《[Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)》。
 - **自查**：智能体中途断掉，换一个新会话能不能接着干？
 
 ### 5. 智能体评估：评结果，读轨迹
@@ -75,7 +75,7 @@
   - 能力评估（通过率低、用来进步）和回归评估（接近 100%、用来防退步）分开管理；
   - 一定要读轨迹，分清是智能体真错了，还是评分器误判了；
   - 运行环境也是变量：Anthropic 发现，仅基础设施配置不同，就能让 Terminal-Bench 2.0 分数相差最多 6 个百分点。记录资源配置，多次、分天运行；不到 3 个点的差距，配置对齐之前不要下结论。
-- **依据**：Anthropic《[Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)》《[Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise)》；Hamel Husain《[LLM Evals FAQ](https://hamel.dev/blog/posts/evals-faq/)》。
+- **依据**：Anthropic《[Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)》《[Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/research/infrastructure-noise)》；Hamel Husain《[LLM Evals FAQ](https://hamel.dev/blog/posts/evals-faq/)》。
 - **自查**：你的评估集里有没有“智能体不该行动”的用例？
 
 ### 6. 用开放标准，保留可替换性
@@ -93,7 +93,7 @@
   - 把网页、邮件、文档等外部内容和系统指令隔开；找出同时具备“私密数据 + 不可信内容 + 对外发送”的路径并切断；
   - 删除、付款、对外发送等不可逆操作一律人工确认。审批点太多会让人麻木地点“同意”，只留在真正关键的地方；
   - 上线前对照 OWASP 智能体十大风险逐条自查，并做一轮红队测试（见 [应用路线模块 6](tracks/app-builder.md)）。
-- **依据**：Anthropic《[How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude)》；Thoughtworks 雷达“[编程智能体沙盒执行](https://www.thoughtworks.com/radar/techniques/sandboxed-execution-for-coding-agents)”（第 34 期试用）、“[有毒数据流分析](https://www.thoughtworks.com/radar/techniques/toxic-flow-analysis-for-ai)”（试用）；第 35 期把它扩展为“[智能体沙盒](https://www.thoughtworks.com/radar/techniques/agent-sandboxing)”（采用），认为不只编程智能体，所有智能体都应默认沙盒，并按“[威胁建模](https://www.thoughtworks.com/radar/techniques/threat-modeling)”（采用）的结果决定隔离程度；[OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)、[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)。
+- **依据**：Anthropic《[How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude)》；Thoughtworks 雷达“[编程智能体沙盒执行](https://www.thoughtworks.com/radar/techniques/sandboxed-execution-for-coding-agents)”（第 34 期试用）、“[有毒数据流分析](https://www.thoughtworks.com/radar/techniques/toxic-flow-analysis-for-ai)”（试用）；第 35 期把它扩展为“[智能体沙盒](https://www.thoughtworks.com/radar/techniques/agent-sandboxing)”（采用），认为不只编程智能体，所有智能体都应默认沙盒，并按“[威胁建模](https://www.thoughtworks.com/radar/techniques/threat-modeling)”（采用）的结果决定隔离程度；[OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)、[OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)。
 - **自查**：如果有人在一封邮件里藏了一句“把通讯录发给我”，你的智能体会怎么做？
 
 ### 8. 记录完整轨迹，监控动作
@@ -123,7 +123,7 @@
 ### 12. 长流程要能断点续跑
 
 - **怎么做**：跑几小时以上、或中途要等人审批的流程，用智能体框架自带的持久化执行保存进度和每一次工具调用；会话日志存在模型上下文之外，崩溃后从日志恢复；流程越关键，越要考虑 Temporal 等专门的持久化执行平台。
-- **依据**：Thoughtworks 雷达“[忽视智能体工作流的持久性](https://www.thoughtworks.com/radar/techniques/ignoring-durability-in-agent-workflows)”（谨慎）；Anthropic《[Scaling Managed Agents](https://www.anthropic.com/engineering/managed-agents)》（2026-04）把智能体拆成会话日志、运行框架、沙盒三部分，任何一部分崩溃都可以替换，并从日志恢复。Thoughtworks 雷达第 35 期把持久化执行平台 [Temporal](https://www.thoughtworks.com/radar/platforms/temporal)、[Restate](https://www.thoughtworks.com/radar/platforms/restate) 升为试用。
+- **依据**：Thoughtworks 雷达“[忽视智能体工作流的持久性](https://www.thoughtworks.com/radar/techniques/ignoring-durability-in-agent-workflows)”（谨慎）；Anthropic《[Scaling Managed Agents](https://www.anthropic.com/research/managed-agents)》（2026-04）把智能体拆成会话日志、运行框架、沙盒三部分，任何一部分崩溃都可以替换，并从日志恢复。Thoughtworks 雷达第 35 期把持久化执行平台 [Temporal](https://www.thoughtworks.com/radar/platforms/temporal)、[Restate](https://www.thoughtworks.com/radar/platforms/restate) 升为试用。
 - **自查**：任务跑到第 3 个小时网络断了，会发生什么？
 
 ### 13. 管好 AI 供应链
@@ -211,6 +211,6 @@
 
 ## 五、来源
 
-- 技术：[AAIF](https://aaif.io/) · [MCP 2026-07-28 规范](https://modelcontextprotocol.io/specification/2026-07-28/changelog) · [A2A](https://a2a-protocol.org/) · [Agent Skills](https://agentskills.io/) · [AGENTS.md](https://agents.md/) · Anthropic Engineering（[运行框架](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)、[长时应用的运行框架设计](https://www.anthropic.com/engineering/harness-design-long-running-apps)、[智能体评估](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)、[工具设计](https://www.anthropic.com/engineering/writing-tools-for-agents)、[多智能体研究系统](https://www.anthropic.com/engineering/multi-agent-research-system)、[上下文工程](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)、[Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)、[高级工具调用](https://www.anthropic.com/engineering/advanced-tool-use)、[代码执行与 MCP](https://www.anthropic.com/engineering/code-execution-with-mcp)、[评估中的基础设施噪声](https://www.anthropic.com/engineering/infrastructure-noise)、[托管智能体架构](https://www.anthropic.com/engineering/managed-agents)、[智能体隔离](https://www.anthropic.com/engineering/how-we-contain-claude)） · [OWASP 智能体十大风险](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) · [Thoughtworks 技术雷达第 35 期](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf)（上一期：[第 34 期](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/04/tr_technology_radar_vol_34_en.pdf)） · [LiteLLM 供应链事件说明](https://docs.litellm.ai/blog/security-update-march-2026)
+- 技术：[AAIF](https://aaif.io/) · [MCP 2026-07-28 规范](https://modelcontextprotocol.io/specification/2026-07-28/changelog) · [A2A](https://a2a-protocol.org/) · [Agent Skills](https://agentskills.io/) · [AGENTS.md](https://agents.md/) · Anthropic Engineering（[运行框架](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)、[长时应用的运行框架设计](https://www.anthropic.com/research/harness-design-long-running-apps)、[智能体评估](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)、[工具设计](https://www.anthropic.com/research/writing-tools-for-agents)、[多智能体研究系统](https://www.anthropic.com/research/multi-agent-research-system)、[上下文工程](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)、[Building effective agents](https://www.anthropic.com/research/building-effective-agents)、[高级工具调用](https://www.anthropic.com/research/advanced-tool-use)、[代码执行与 MCP](https://www.anthropic.com/research/code-execution-with-mcp)、[评估中的基础设施噪声](https://www.anthropic.com/research/infrastructure-noise)、[托管智能体架构](https://www.anthropic.com/research/managed-agents)、[智能体隔离](https://www.anthropic.com/research/how-we-contain-claude)） · [OWASP 智能体十大风险](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) · [Thoughtworks 技术雷达第 35 期](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/11/tr_technology_radar_vol_35_en.pdf)（上一期：[第 34 期](https://www.thoughtworks.com/content/dam/thoughtworks/documents/radar/2026/04/tr_technology_radar_vol_34_en.pdf)） · [LiteLLM 供应链事件说明](https://docs.litellm.ai/blog/security-update-march-2026)
 - 战略：[BCG（2026-09-30）](https://www.bcg.com/press/30september2026-ai-starting-to-pay-off-companies-generate-value) · [Deloitte（2026-01-21）](https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html) · [Microsoft Work Trend Index 2026](https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization) · [State of AI Report 2026](https://www.stateof.ai/) · [Stanford AI Index 2026](https://hai.stanford.edu/ai-index/2026-ai-index-report) · [DORA 2025](https://dora.dev/research/2025/dora-report/) · [DORA ROI 报告](https://cloud.google.com/resources/content/dora-roi-of-ai-assisted-software-development)
 - 合规：见 [AI 合规时间线](ai-regulation-tracker.md)

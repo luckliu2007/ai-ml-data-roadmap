@@ -14,7 +14,7 @@
 
 📖 必读
 - [Artificial Analysis](https://artificialanalysis.ai/)：独立第三方对各家模型质量、速度、价格的横向评测。
-- [LMArena 排行榜](https://lmarena.ai/leaderboard)：基于大量真人盲评的模型排名。
+- [Arena 排行榜](https://arena.ai/leaderboard)（原 LMArena）：基于大量真人盲评的模型排名。
 - 各家官方文档的模型概览页（Claude / OpenAI / Gemini / DeepSeek / 通义千问），重点看上下文长度、价格、是否支持工具调用和多模态。
 - 别忽略开源权重模型和小模型：Thoughtworks 技术雷达第 35 期把[小语言模型](https://www.thoughtworks.com/radar/techniques/small-language-models)由“评估”升为“试用”（摘要、结构化抽取、意图分类、基础编码等窄任务，小模型更便宜、延迟更低），并新增[开源权重模型](https://www.thoughtworks.com/radar/techniques/open-weight-models)（试用）、把“[一律用前沿模型](https://www.thoughtworks.com/radar/techniques/blanket-frontier-model-usage)”列为“谨慎”；数据不能出境或必须本地部署时，开源权重模型往往是首选。
 
@@ -120,7 +120,7 @@
 
 | 方向 | 资源 | 说明 |
 | --- | --- | --- |
-| 实时语音 | [OpenAI Realtime API 指南](https://developers.openai.com/api/docs/guides/realtime)、[Gemini Live API](https://ai.google.dev/gemini-api/docs/live-api) | 官方文档：低延迟的语音进、语音出，支持打断和工具调用 |
+| 实时语音 | [OpenAI Realtime API 指南](https://developers.openai.com/api/docs/guides/realtime)、[Gemini Live API](https://aistudio.google.com/docs/live-api) | 官方文档：低延迟的语音进、语音出，支持打断和工具调用 |
 | 实时语音 | [Pipecat](https://github.com/pipecat-ai/pipecat)（约 1.7 万星）、[LiveKit Agents](https://github.com/livekit/agents)（约 1.5 万星） | 开源框架：把语音识别、大模型、语音合成和电话 / WebRTC 串成可上线的语音智能体 |
 | 操作电脑 | [Claude Computer use 工具文档](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | 官方文档：让模型看屏幕截图、移动鼠标、敲键盘 |
 | 操作浏览器 | [browser-use](https://github.com/browser-use/browser-use)（约 12 万星） | 开源库：让智能体打开网页、点击、填表、提取信息 |

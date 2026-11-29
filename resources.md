@@ -33,7 +33,7 @@
 | 资源 | 路线 | 说明 | 语言 | 费用 |
 | --- | --- | --- | --- | --- |
 | [Artificial Analysis](https://artificialanalysis.ai/) | 🛠️ | 独立评测各模型的质量、速度、价格 | 英 | 免费 |
-| [LMArena 排行榜](https://lmarena.ai/leaderboard) | 🛠️ | 真人盲评的模型排名 | 英 | 免费 |
+| [Arena 排行榜](https://arena.ai/leaderboard)（原 LMArena） | 🛠️ | 真人盲评的模型排名 | 英 | 免费 |
 
 ## 提示与上下文工程
 
@@ -70,7 +70,7 @@
 | [RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques)（约 3 万星） | 🛠️ | 进阶 RAG 技术的可运行 notebook | 英 | 免费 |
 | [RAGFlow](https://github.com/infiniflow/ragflow)（约 9.2 万星） | 🛠️ | 开源 RAG 引擎，擅长复杂文档解析 | 英 / 中 | 开源 |
 | [Docling](https://github.com/docling-project/docling)（约 7 万星） | 🛠️ | 开源文档解析：PDF、扫描件、Office 文件转 Markdown / JSON，可自托管；Thoughtworks 雷达列为“试用” | 英 | 开源 |
-| [PageIndex](https://github.com/VectifyAI/PageIndex)（[文档](https://docs.pageindex.ai)，约 4 万星） | 🛠️ | 无向量 RAG：为长文档生成层级目录树索引，由大模型推理逐层查找相关章节，不用向量库和切块，适合财报、法规等长专业文档；可与向量检索方案对比学习 | 英 | 开源 |
+| [PageIndex](https://github.com/VectifyAI/PageIndex)（[文档](https://pageindex.ai/docs)，约 4 万星） | 🛠️ | 无向量 RAG：为长文档生成层级目录树索引，由大模型推理逐层查找相关章节，不用向量库和切块，适合财报、法规等长专业文档；可与向量检索方案对比学习 | 英 | 开源 |
 
 ## 智能体、工具与工作流
 
@@ -95,7 +95,7 @@
 | [Dify](https://github.com/langgenius/dify)（约 16 万星） | 🛠️ | 开源 LLM 应用开发平台：工作流、RAG、智能体 | 英 / 中 | 可自托管 |
 | [Coze Studio](https://github.com/coze-dev/coze-studio)（约 2.2 万星） | 🛠️ | 字节跳动扣子开源版，可视化搭建智能体 | 中 / 英 | 开源 |
 | [OpenAI Realtime API 指南](https://developers.openai.com/api/docs/guides/realtime) | 🛠️ | 实时语音智能体官方文档 | 英 | 免费（API 按量付费） |
-| [Gemini Live API](https://ai.google.dev/gemini-api/docs/live-api) | 🛠️ | 实时语音 / 视频交互官方文档 | 英 | 免费（API 按量付费） |
+| [Gemini Live API](https://aistudio.google.com/docs/live-api) | 🛠️ | 实时语音 / 视频交互官方文档 | 英 | 免费（API 按量付费） |
 | [Pipecat](https://github.com/pipecat-ai/pipecat)（约 1.7 万星） | 🛠️ | 开源实时语音与多模态智能体框架 | 英 | 开源 |
 | [LiveKit Agents](https://github.com/livekit/agents)（约 1.5 万星） | 🛠️ | 开源实时语音智能体框架，支持 WebRTC 与电话 | 英 | 开源 |
 | [Claude Computer use 工具文档](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | 🛠️ | 让模型操作电脑的官方文档 | 英 | 免费（API 按量付费） |
