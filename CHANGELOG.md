@@ -1,5 +1,11 @@
 # 更新日志
 
+## 2026-11-29 · 雷达收录与合规更新
+
+- `resources.md`：智能体一节新增 Datawhale《Deep Agents 实战》中文教程（Deep Agents 为技术雷达第 35 期“试用”）
+- `ai-regulation-tracker.md`：欧盟 2026-08-02 一行补充欧盟委员会第 50 条透明度实施指南（2026-11-12 刊登官方公报，C/2026/6005）和自愿性的 AI 生成内容透明度行为准则
+- `ROADMAP.md`：持续跟踪核对（MCP 规范、欧盟 AI 法）
+
 ## 2026-11-11 · 对标 GitHub 最佳实践
 
 - 新增 `CODE_OF_CONDUCT.md`（贡献者公约 3.0 中文版）、`.github/ISSUE_TEMPLATE/`（推荐资源、失效链接、内容勘误三个表单）、`.github/PULL_REQUEST_TEMPLATE.md`、`.github/dependabot.yml`、`_config.yml`（GitHub Pages）

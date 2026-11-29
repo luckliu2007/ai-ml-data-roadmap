@@ -59,3 +59,5 @@ elder-plinius/CL4R1T4S
 loopx-project/loopx
 alexgreensh/token-optimizer
 JuneYaooo/rea-video
+deusyu/harness-engineering
+aoci-spec/aoci-code
