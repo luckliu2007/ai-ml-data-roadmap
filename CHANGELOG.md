@@ -1,5 +1,12 @@
 # 更新日志
 
+## 2026-11-29 · 链接维护
+
+- Anthropic 工程文章的地址从 `anthropic.com/engineering/…` 永久迁到 `anthropic.com/research/…`，`best-practices-2026.md`、`resources.md`、`tracks/app-builder.md`、`framework.md` 和事故手册模板共 50 处链接改为新地址
+- LMArena 已于 2026-01 更名 Arena，排行榜链接改为 arena.ai（`resources.md`、`tracks/app-builder.md`）
+- Gemini Live API 文档迁到 Google AI Studio，PageIndex 文档改为 pageindex.ai/docs
+- `.github/workflows/link-check.yml`：github.com 的 blob 链接改到 raw.githubusercontent.com 检查（GitHub 对 Actions 的匿名页面请求间歇性返回 503）
+
 ## 2026-11-29 · 雷达收录与合规更新
 
 - `resources.md`：智能体一节新增 Datawhale《Deep Agents 实战》中文教程（Deep Agents 为技术雷达第 35 期“试用”）

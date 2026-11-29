@@ -17,23 +17,23 @@
 | [A2A 协议](https://a2a-protocol.org/) | 🛠️ | 智能体之间互相发现和协作的开放协议 | 英 | 免费 |
 | [Agent Skills 规范](https://agentskills.io/) | 🛠️ | 把指令、脚本和资源打包成可跨产品复用的能力 | 英 | 免费 |
 | [AGENTS.md](https://agents.md/) | 🛠️ | 写给编程智能体的项目说明文件格式 | 英 | 免费 |
-| [Anthropic：Writing effective tools for AI agents](https://www.anthropic.com/engineering/writing-tools-for-agents) | 🛠️ | 智能体工具设计原则 | 英 | 免费 |
-| [Anthropic：Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) | 🛠️ | 跨多个上下文窗口的长任务运行框架 | 英 | 免费 |
-| [Anthropic：Harness design for long-running apps](https://www.anthropic.com/engineering/harness-design-long-running-apps) | 🛠️ | 长时应用开发的运行框架设计 | 英 | 免费 |
-| [Anthropic：Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) | 🛠️ | 智能体评估方法 | 英 | 免费 |
-| [Anthropic：How we built our multi-agent research system](https://www.anthropic.com/engineering/multi-agent-research-system) | 🛠️ | 多智能体系统的设计与经验 | 英 | 免费 |
-| [Anthropic：Introducing advanced tool use](https://www.anthropic.com/engineering/advanced-tool-use) | 🛠️ | 工具搜索、程序化工具调用、工具调用示例（2025-11） | 英 | 免费 |
-| [Anthropic：Code execution with MCP](https://www.anthropic.com/engineering/code-execution-with-mcp) | 🛠️ | 让模型写代码调用 MCP 工具，按需加载、减少 token（2025-11） | 英 | 免费 |
-| [Anthropic：Scaling Managed Agents](https://www.anthropic.com/engineering/managed-agents) | 🛠️ | 把智能体拆成会话日志、运行框架、沙盒三部分，可替换、可恢复（2026-04） | 英 | 免费 |
-| [Anthropic：How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude) | 🛠️ 🧭 | 智能体隔离：先限制环境、凭证不进沙盒、把允许访问的域名当作能力来管（2026-05） | 英 | 免费 |
-| [Anthropic：Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise) | 🛠️ | 运行环境配置对智能体评估分数的影响（2026-02） | 英 | 免费 |
+| [Anthropic：Writing effective tools for AI agents](https://www.anthropic.com/research/writing-tools-for-agents) | 🛠️ | 智能体工具设计原则 | 英 | 免费 |
+| [Anthropic：Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | 🛠️ | 跨多个上下文窗口的长任务运行框架 | 英 | 免费 |
+| [Anthropic：Harness design for long-running apps](https://www.anthropic.com/research/harness-design-long-running-apps) | 🛠️ | 长时应用开发的运行框架设计 | 英 | 免费 |
+| [Anthropic：Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | 🛠️ | 智能体评估方法 | 英 | 免费 |
+| [Anthropic：How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system) | 🛠️ | 多智能体系统的设计与经验 | 英 | 免费 |
+| [Anthropic：Introducing advanced tool use](https://www.anthropic.com/research/advanced-tool-use) | 🛠️ | 工具搜索、程序化工具调用、工具调用示例（2025-11） | 英 | 免费 |
+| [Anthropic：Code execution with MCP](https://www.anthropic.com/research/code-execution-with-mcp) | 🛠️ | 让模型写代码调用 MCP 工具，按需加载、减少 token（2025-11） | 英 | 免费 |
+| [Anthropic：Scaling Managed Agents](https://www.anthropic.com/research/managed-agents) | 🛠️ | 把智能体拆成会话日志、运行框架、沙盒三部分，可替换、可恢复（2026-04） | 英 | 免费 |
+| [Anthropic：How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude) | 🛠️ 🧭 | 智能体隔离：先限制环境、凭证不进沙盒、把允许访问的域名当作能力来管（2026-05） | 英 | 免费 |
+| [Anthropic：Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/research/infrastructure-noise) | 🛠️ | 运行环境配置对智能体评估分数的影响（2026-02） | 英 | 免费 |
 
 ## 模型选型
 
 | 资源 | 路线 | 说明 | 语言 | 费用 |
 | --- | --- | --- | --- | --- |
 | [Artificial Analysis](https://artificialanalysis.ai/) | 🛠️ | 独立评测各模型的质量、速度、价格 | 英 | 免费 |
-| [LMArena 排行榜](https://lmarena.ai/leaderboard) | 🛠️ | 真人盲评的模型排名 | 英 | 免费 |
+| [Arena 排行榜](https://arena.ai/leaderboard)（原 LMArena） | 🛠️ | 真人盲评的模型排名 | 英 | 免费 |
 
 ## 提示与上下文工程
 
@@ -41,7 +41,7 @@
 | --- | --- | --- | --- | --- |
 | [Anthropic: Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview) | 🛠️ | 官方提示工程指南 | 英 | 免费 |
 | [OpenAI: Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering) | 🛠️ | 官方提示工程指南 | 英 | 免费 |
-| [Anthropic: Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | 🛠️ 🧭 | 上下文工程的系统阐述 | 英 | 免费 |
+| [Anthropic: Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents) | 🛠️ 🧭 | 上下文工程的系统阐述 | 英 | 免费 |
 | [Prompt Engineering Guide](https://www.promptingguide.ai/)（[GitHub](https://github.com/dair-ai/Prompt-Engineering-Guide)，约 7.9 万星） | 🛠️ | 提示技巧与论文索引，含中文版 | 英 / 中 | 免费 |
 | [Learn Prompting](https://learnprompting.org/) | 🛠️ | 由浅入深的提示课程 | 英 | 部分免费 |
 | [GEPA](https://github.com/gepa-ai/gepa)（约 7.3 千星，[论文](https://arxiv.org/abs/2507.19457)） | 🛠️ | 自动优化提示的开源框架：让模型读完整执行轨迹、反思失败原因后改写提示，按评估指标保留最优版本，也能优化代码和智能体配置；已集成进 DSPy（`dspy.GEPA`）。先有评估集和指标再用 | 英 | 开源 |
@@ -70,13 +70,13 @@
 | [RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques)（约 3 万星） | 🛠️ | 进阶 RAG 技术的可运行 notebook | 英 | 免费 |
 | [RAGFlow](https://github.com/infiniflow/ragflow)（约 9.2 万星） | 🛠️ | 开源 RAG 引擎，擅长复杂文档解析 | 英 / 中 | 开源 |
 | [Docling](https://github.com/docling-project/docling)（约 7 万星） | 🛠️ | 开源文档解析：PDF、扫描件、Office 文件转 Markdown / JSON，可自托管；Thoughtworks 雷达列为“试用” | 英 | 开源 |
-| [PageIndex](https://github.com/VectifyAI/PageIndex)（[文档](https://docs.pageindex.ai)，约 4 万星） | 🛠️ | 无向量 RAG：为长文档生成层级目录树索引，由大模型推理逐层查找相关章节，不用向量库和切块，适合财报、法规等长专业文档；可与向量检索方案对比学习 | 英 | 开源 |
+| [PageIndex](https://github.com/VectifyAI/PageIndex)（[文档](https://pageindex.ai/docs)，约 4 万星） | 🛠️ | 无向量 RAG：为长文档生成层级目录树索引，由大模型推理逐层查找相关章节，不用向量库和切块，适合财报、法规等长专业文档；可与向量检索方案对比学习 | 英 | 开源 |
 
 ## 智能体、工具与工作流
 
 | 资源 | 路线 | 说明 | 语言 | 费用 |
 | --- | --- | --- | --- | --- |
-| [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) | 🛠️ 🧭 | 五种工作流模式；“能简单就别上智能体” | 英 | 免费 |
+| [Anthropic: Building effective agents](https://www.anthropic.com/research/building-effective-agents) | 🛠️ 🧭 | 五种工作流模式；“能简单就别上智能体” | 英 | 免费 |
 | [OpenAI: A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) | 🛠️ | 选模型、定义工具、写指令、设护栏 | 英 | 免费 |
 | [12-Factor Agents](https://github.com/humanlayer/12-factor-agents)（约 2.7 万星） | 🛠️ | 可靠智能体软件的 12 条原则 | 英 | 免费 |
 | [Awesome Harness Engineering](https://github.com/ai-boost/awesome-harness-engineering)（约 5 千星） | 🛠️ | 智能体运行框架（harness）资料合集：按智能体循环、任务规划、上下文压缩、工具设计、权限、记忆、验证、可观测性分类，Foundations 部分以 Anthropic、OpenAI、Martin Fowler 等一手文章为主；适合读完上方官方文章后按专题延伸 | 英 | 免费 |
@@ -95,7 +95,7 @@
 | [Dify](https://github.com/langgenius/dify)（约 16 万星） | 🛠️ | 开源 LLM 应用开发平台：工作流、RAG、智能体 | 英 / 中 | 可自托管 |
 | [Coze Studio](https://github.com/coze-dev/coze-studio)（约 2.2 万星） | 🛠️ | 字节跳动扣子开源版，可视化搭建智能体 | 中 / 英 | 开源 |
 | [OpenAI Realtime API 指南](https://developers.openai.com/api/docs/guides/realtime) | 🛠️ | 实时语音智能体官方文档 | 英 | 免费（API 按量付费） |
-| [Gemini Live API](https://ai.google.dev/gemini-api/docs/live-api) | 🛠️ | 实时语音 / 视频交互官方文档 | 英 | 免费（API 按量付费） |
+| [Gemini Live API](https://aistudio.google.com/docs/live-api) | 🛠️ | 实时语音 / 视频交互官方文档 | 英 | 免费（API 按量付费） |
 | [Pipecat](https://github.com/pipecat-ai/pipecat)（约 1.7 万星） | 🛠️ | 开源实时语音与多模态智能体框架 | 英 | 开源 |
 | [LiveKit Agents](https://github.com/livekit/agents)（约 1.5 万星） | 🛠️ | 开源实时语音智能体框架，支持 WebRTC 与电话 | 英 | 开源 |
 | [Claude Computer use 工具文档](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | 🛠️ | 让模型操作电脑的官方文档 | 英 | 免费（API 按量付费） |

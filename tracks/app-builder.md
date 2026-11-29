@@ -14,7 +14,7 @@
 
 📖 必读
 - [Artificial Analysis](https://artificialanalysis.ai/)：独立第三方对各家模型质量、速度、价格的横向评测。
-- [LMArena 排行榜](https://lmarena.ai/leaderboard)：基于大量真人盲评的模型排名。
+- [Arena 排行榜](https://arena.ai/leaderboard)（原 LMArena）：基于大量真人盲评的模型排名。
 - 各家官方文档的模型概览页（Claude / OpenAI / Gemini / DeepSeek / 通义千问），重点看上下文长度、价格、是否支持工具调用和多模态。
 - 别忽略开源权重模型和小模型：Thoughtworks 技术雷达第 35 期把[小语言模型](https://www.thoughtworks.com/radar/techniques/small-language-models)由“评估”升为“试用”（摘要、结构化抽取、意图分类、基础编码等窄任务，小模型更便宜、延迟更低），并新增[开源权重模型](https://www.thoughtworks.com/radar/techniques/open-weight-models)（试用）、把“[一律用前沿模型](https://www.thoughtworks.com/radar/techniques/blanket-frontier-model-usage)”列为“谨慎”；数据不能出境或必须本地部署时，开源权重模型往往是首选。
 
@@ -34,7 +34,7 @@
 📖 必读
 - Anthropic《[Prompt engineering overview](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)》：官方提示工程指南，结构清楚、例子实用。
 - OpenAI《[Prompt engineering](https://developers.openai.com/api/docs/guides/prompt-engineering)》：官方指南，可与上一篇对照着读。
-- Anthropic《[Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)》：为什么“上下文工程”取代了“提示工程”成为核心能力，以及压缩、结构化笔记、子智能体等手法。
+- Anthropic《[Effective context engineering for AI agents](https://www.anthropic.com/research/effective-context-engineering-for-ai-agents)》：为什么“上下文工程”取代了“提示工程”成为核心能力，以及压缩、结构化笔记、子智能体等手法。
 - 参考手册：[Prompt Engineering Guide](https://www.promptingguide.ai/)（[GitHub](https://github.com/dair-ai/Prompt-Engineering-Guide)，有中文版）。
 
 🛠️ 动手
@@ -95,12 +95,12 @@
 🎯 掌握“工作流 vs 智能体”的选择，会用 MCP 接工具、用 Skills 打包能力、用低代码平台搭流程。
 
 📖 必读
-- Anthropic《[Building effective agents](https://www.anthropic.com/engineering/building-effective-agents)》：最被广泛引用的智能体设计文章，提炼出提示链、路由、并行、编排者-执行者、评估者-优化者五种工作流模式，核心建议是“能用简单方案就别上智能体”。
+- Anthropic《[Building effective agents](https://www.anthropic.com/research/building-effective-agents)》：最被广泛引用的智能体设计文章，提炼出提示链、路由、并行、编排者-执行者、评估者-优化者五种工作流模式，核心建议是“能用简单方案就别上智能体”。
 - OpenAI《[A practical guide to building agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf)》：从选模型、定义工具、写指令到护栏设计的实操指南。
 - [12-Factor Agents](https://github.com/humanlayer/12-factor-agents)：把智能体做成可靠软件的 12 条原则。
-- Anthropic《[Writing effective tools for AI agents](https://www.anthropic.com/engineering/writing-tools-for-agents)》：工具少而精、按工作流设计、返回高信号信息、把工具描述当提示词来写。
-- Anthropic《[Introducing advanced tool use](https://www.anthropic.com/engineering/advanced-tool-use)》《[Code execution with MCP](https://www.anthropic.com/engineering/code-execution-with-mcp)》：工具多了以后，用工具搜索按需加载定义，让模型写代码来调用工具、把中间结果留在上下文之外，可以大幅减少 token 消耗。
-- Anthropic《[Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)》：长任务智能体的运行框架：功能清单、进度文件、一次只做一个功能、端到端验证后才算完成。
+- Anthropic《[Writing effective tools for AI agents](https://www.anthropic.com/research/writing-tools-for-agents)》：工具少而精、按工作流设计、返回高信号信息、把工具描述当提示词来写。
+- Anthropic《[Introducing advanced tool use](https://www.anthropic.com/research/advanced-tool-use)》《[Code execution with MCP](https://www.anthropic.com/research/code-execution-with-mcp)》：工具多了以后，用工具搜索按需加载定义，让模型写代码来调用工具、把中间结果留在上下文之外，可以大幅减少 token 消耗。
+- Anthropic《[Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents)》：长任务智能体的运行框架：功能清单、进度文件、一次只做一个功能、端到端验证后才算完成。
 - [MCP 官方文档](https://modelcontextprotocol.io/) + [MCP For Beginners](https://github.com/microsoft/mcp-for-beginners)（微软，多语言示例）。按 [2026-07-28 版规范](https://modelcontextprotocol.io/specification/2026-07-28/changelog)开发：这一版改为无状态核心，旧的 HTTP+SSE 传输已弃用。多个智能体之间互相调用，看 [A2A 协议](https://a2a-protocol.org/)。Thoughtworks 雷达提醒[不要默认使用 MCP](https://www.thoughtworks.com/radar/techniques/mcp-by-default)：一个有完善 `--help`、返回 JSON 的命令行工具往往就够了，需要结构化契约、OAuth 授权或多租户管控时再上 MCP。
 - [Agent Skills](https://github.com/anthropics/skills)：把指令、脚本和资源打包成智能体可按需加载的能力。格式已发布为开放标准，见 [agentskills.io](https://agentskills.io/)。
 - 中文系统教程：[hello-agents《从零开始构建智能体》](https://github.com/datawhalechina/hello-agents)。
@@ -120,7 +120,7 @@
 
 | 方向 | 资源 | 说明 |
 | --- | --- | --- |
-| 实时语音 | [OpenAI Realtime API 指南](https://developers.openai.com/api/docs/guides/realtime)、[Gemini Live API](https://ai.google.dev/gemini-api/docs/live-api) | 官方文档：低延迟的语音进、语音出，支持打断和工具调用 |
+| 实时语音 | [OpenAI Realtime API 指南](https://developers.openai.com/api/docs/guides/realtime)、[Gemini Live API](https://aistudio.google.com/docs/live-api) | 官方文档：低延迟的语音进、语音出，支持打断和工具调用 |
 | 实时语音 | [Pipecat](https://github.com/pipecat-ai/pipecat)（约 1.7 万星）、[LiveKit Agents](https://github.com/livekit/agents)（约 1.5 万星） | 开源框架：把语音识别、大模型、语音合成和电话 / WebRTC 串成可上线的语音智能体 |
 | 操作电脑 | [Claude Computer use 工具文档](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) | 官方文档：让模型看屏幕截图、移动鼠标、敲键盘 |
 | 操作浏览器 | [browser-use](https://github.com/browser-use/browser-use)（约 12 万星） | 开源库：让智能体打开网页、点击、填表、提取信息 |
@@ -137,7 +137,7 @@
 
 📖 必读
 - Hamel Husain《[LLM Evals FAQ](https://hamel.dev/blog/posts/evals-faq/)》+《[Your AI Product Needs Evals](https://hamel.dev/blog/posts/evals/)》。核心方法：
-- Anthropic《[Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)》：智能体评估的专门方法：评最终结果而不是死卡步骤，正反例平衡，多次运行看 pass@k 和 pass^k，能力评估和回归评估分开，一定要读轨迹。
+- Anthropic《[Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents)》：智能体评估的专门方法：评最终结果而不是死卡步骤，正反例平衡，多次运行看 pass@k 和 pass^k，能力评估和回归评估分开，一定要读轨迹。
   1. 先亲自读 20–50 条真实记录做**错误分析**，再写自动化检查；
   2. 失败类型从数据中归纳，不预先拍脑袋定指标；
   3. 用**通过 / 不通过**的二元判断，而不是 1–5 分；
@@ -180,7 +180,7 @@
 | 追踪与可观测 | [OpenTelemetry GenAI 语义约定](https://github.com/open-telemetry/semantic-conventions-genai)、[Langfuse](https://github.com/langfuse/langfuse)、[Arize Phoenix](https://github.com/Arize-ai/phoenix) | 记录每次模型调用和工具调用的输入输出、成本、延迟。用 OpenTelemetry 标准埋点，以后换工具不用重写；GenAI 约定目前仍是 Development 状态，字段可能改名，要固定版本 |
 | AI 网关 | [LiteLLM](https://github.com/BerriAI/litellm) | 多家模型统一接入、故障切换、预算控制、访问控制和数据脱敏（雷达“试用”）。锁定版本：2026-03 曾有两个 PyPI 版本被投毒 |
 | 评估框架 | [DeepEval](https://github.com/confident-ai/deepeval)、[promptfoo](https://github.com/promptfoo/promptfoo) | 把评估集写成能在 CI 里自动跑的测试；DeepEval 有工具调用正确性、任务完成度等智能体指标（雷达“试用”） |
-| 评估环境 | Anthropic《[Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/engineering/infrastructure-noise)》 | 资源配置不同，智能体评估分数可差 6 个百分点；记录配置、多次运行，不到 3 个点的差距别急着下结论 |
+| 评估环境 | Anthropic《[Quantifying infrastructure noise in agentic coding evals](https://www.anthropic.com/research/infrastructure-noise)》 | 资源配置不同，智能体评估分数可差 6 个百分点；记录配置、多次运行，不到 3 个点的差距别急着下结论 |
 | 微调（按需） | [Unsloth](https://github.com/unslothai/unsloth) | 提示和 RAG 都试过仍达不到要求、又有足够的标注数据时，再考虑微调开源模型（雷达“评估”） |
 
 📦 产出（追加）：一个追踪看板，能看到单次任务成本、P95 延迟和失败率，并能点开任意一次运行的完整轨迹。
