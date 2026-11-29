@@ -74,4 +74,4 @@
 - [ ] 依赖版本已锁定；第三方 Skills、插件、MCP 服务器经过审核
 - [ ] 本手册的联系人和渠道已填写，并演练过一次
 
-> 依据：Anthropic《[How we contain Claude across products](https://www.anthropic.com/engineering/how-we-contain-claude)》（2026-05）、《[Scaling Managed Agents](https://www.anthropic.com/engineering/managed-agents)》（2026-04）；[OWASP 智能体应用十大风险](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)；LiteLLM [2026-03 供应链事件说明](https://docs.litellm.ai/blog/security-update-march-2026)。
+> 依据：Anthropic《[How we contain Claude across products](https://www.anthropic.com/research/how-we-contain-claude)》（2026-05）、《[Scaling Managed Agents](https://www.anthropic.com/research/managed-agents)》（2026-04）；[OWASP 智能体应用十大风险](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/)；LiteLLM [2026-03 供应链事件说明](https://docs.litellm.ai/blog/security-update-march-2026)。
