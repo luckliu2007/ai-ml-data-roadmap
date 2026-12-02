@@ -1,5 +1,11 @@
 # 更新日志
 
+## 2026-12-02 · AI 事故库与欧盟新增禁止条款
+
+- `resources.md`：安全与红队测试一节新增 AI Incident Database（附 OECD AI 事故监测），上线前查同类产品的真实事故
+- `ai-regulation-tracker.md`：2026-12-02 一行补充欧洲议会公告、违反禁止条款的罚款上限，以及对图像 / 视频生成功能的检查要求
+- `ROADMAP.md`：持续跟踪核对（欧盟 2026-12-02 节点已到，下一个节点 2027-12-02；MCP 规范无新版）
+
 ## 2026-11-29 · 链接维护
 
 - Anthropic 工程文章的地址从 `anthropic.com/engineering/…` 永久迁到 `anthropic.com/research/…`，`best-practices-2026.md`、`resources.md`、`tracks/app-builder.md`、`framework.md` 和事故手册模板共 50 处链接改为新地址

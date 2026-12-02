@@ -125,6 +125,7 @@
 | --- | --- | --- | --- | --- |
 | [NIST AI 100-2 E2025](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) | 🛠️ 🧭 | 对抗性机器学习攻击与防护的分类和术语 | 英 | 免费 |
 | [OWASP Top 10 for Agentic Applications 2026](https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications-for-2026/) | 🛠️ 🧭 | 智能体应用十大安全风险（2025-12 发布） | 英 | 免费 |
+| [AI Incident Database](https://incidentdatabase.ai/) | 🛠️ 🧭 | Responsible AI Collaborative 维护的真实 AI 事故库（前身由 Partnership on AI 发起），可按涉事企业和行业检索，每条附原始报道；另见 OECD 根据全球新闻汇集的 [AI 事故监测](https://oecd.ai/en/incidents)。上线前查同类产品出过什么事，写进评估集和[事故响应手册](templates/ai-incident-runbook.md) | 英 | 免费 |
 | [MITRE ATLAS](https://atlas.mitre.org/) | 🛠️ | 针对 AI 系统的攻击战术与技术知识库 | 英 | 免费 |
 | [Agent Scan](https://github.com/snyk/agent-scan)（约 3 千星） | 🛠️ | Snyk 开源的智能体生态扫描器：发现本机的 MCP 服务器和 Skills，检查提示注入、工具投毒、有毒数据流、硬编码密钥；扫描时会把组件元数据发给 Snyk，雷达“评估” | 英 | 开源 |
 | [Simon Willison：The lethal trifecta](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) | 🛠️ 🧭 | “致命三要素”：私密数据 + 不可信内容 + 对外通信，判断智能体是否危险的简明框架 | 英 | 免费 |
