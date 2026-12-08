@@ -1,5 +1,10 @@
 # 更新日志
 
+## 2026-12-08 · 对标高星项目：路线图、英文首页、AGENTS.md
+
+- `README.md`：两条路线一览前新增 Mermaid 路线图（定级 → 选路线 → 6 个模块 → 毕业 → 复测），顶部加中英文切换
+- 新增 `README.en.md`（完整英文首页）、`AGENTS.md`（给 AI 编程智能体和贡献者的项目约定）、`.editorconfig`
+
 ## 2026-12-02 · AI 事故库与欧盟新增禁止条款
 
 - `resources.md`：安全与红队测试一节新增 AI Incident Database（附 OECD AI 事故监测），上线前查同类产品的真实事故
