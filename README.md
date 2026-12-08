@@ -3,6 +3,8 @@
 [![Link Check](https://github.com/luckliu2007/ai-ml-data-roadmap/actions/workflows/link-check.yml/badge.svg)](https://github.com/luckliu2007/ai-ml-data-roadmap/actions/workflows/link-check.yml)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](./LICENSE)
 
+**简体中文** · [English](README.en.md)
+
 一套**以产出为驱动**的 AI 学习框架，面向两类人：
 
 - **AI 应用 / 产品构建者**：不必从数学推导学起，但要把大模型真正用进产品和工作流，并能证明它“有效”。
@@ -44,6 +46,17 @@
 5. 想留下进度记录：Fork 本仓库，在自己的副本里勾选自测清单、填写每周记录，每次提交就是一条学习记录；想收到本仓库的更新，点右上角 Watch → All Activity。
 
 ## 两条路线一览
+
+```mermaid
+flowchart TD
+    A["自测定级<br/>self-assessment.md"] --> B{"选一条路线"}
+    B -->|"把 AI 用进产品和工作流"| C["应用构建者 · 12 周"]
+    B -->|"判断价值、组织落地、管住风险"| D["管理者 · 8 周"]
+    C --> C1["1 模型认知与选型"] --> C2["2 提示与上下文工程"] --> C3["3 AI 编程智能体"] --> C4["4 知识库与 RAG"] --> C5["5 智能体、工具与工作流"] --> C6["6 评估驱动的产品化"] --> C7["毕业：上线一个有评估集的 AI 应用"]
+    D --> D1["1 AI 能力与局限"] --> D2["2 产业影响与价值池"] --> D3["3 用例发现与优先级"] --> D4["4 从试点到规模化"] --> D5["5 风险、治理与合规"] --> D6["6 投资、度量与 AI 战略"] --> D7["毕业：AI 战略备忘录 + 用例组合"]
+    C7 --> E["对照 L1–L4 能力标准复测"]
+    D7 --> E
+```
 
 | 模块 | 应用构建者（12 周） | 管理者（8 周） |
 | --- | --- | --- |
